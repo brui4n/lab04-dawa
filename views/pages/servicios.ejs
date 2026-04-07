@@ -1,0 +1,104 @@
+<%- include('../partials/header') %>
+
+<!-- PAGE HEADER -->
+<section class="page-header py-5">
+    <div class="container text-center text-white">
+        <span class="badge badge-custom mb-3">Lo que ofrecemos</span>
+        <h1 class="display-5 fw-bold">Nuestros <span class="text-gradient">Servicios</span></h1>
+        <p class="lead text-white-50">Soluciones tecnológicas adaptadas a las necesidades de tu negocio.</p>
+    </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="py-6">
+    <div class="container">
+        <div class="row g-4">
+            <%
+            const servicios = [
+                {
+                    icono: 'bi-code-slash',
+                    titulo: 'Desarrollo Web',
+                    desc: 'Creamos sitios y aplicaciones web modernas con React, Vue, Node.js y más. Diseño responsivo y alto rendimiento garantizado.',
+                    precio: 'Desde $500'
+                },
+                {
+                    icono: 'bi-phone',
+                    titulo: 'Apps Móviles',
+                    desc: 'Desarrollamos aplicaciones nativas y multiplataforma con React Native y Flutter para iOS y Android.',
+                    precio: 'Desde $1,200'
+                },
+                {
+                    icono: 'bi-cloud-arrow-up',
+                    titulo: 'Cloud & DevOps',
+                    desc: 'Migramos tu infraestructura a AWS, GCP o Azure con pipelines CI/CD automatizados y monitoreo 24/7.',
+                    precio: 'Desde $300/mes'
+                },
+                {
+                    icono: 'bi-bar-chart-line',
+                    titulo: 'Consultoría IT',
+                    desc: 'Auditamos tus procesos tecnológicos y diseñamos una hoja de ruta estratégica para digitalizar tu empresa.',
+                    precio: 'Desde $200'
+                },
+                {
+                    icono: 'bi-shield-lock',
+                    titulo: 'Ciberseguridad',
+                    desc: 'Protegemos tus activos digitales con auditorías de seguridad, pentesting y planes de respuesta a incidentes.',
+                    precio: 'Desde $400'
+                },
+                {
+                    icono: 'bi-palette',
+                    titulo: 'Diseño UX/UI',
+                    desc: 'Diseñamos interfaces intuitivas y atractivas que mejoran la experiencia del usuario y convierten más.',
+                    precio: 'Desde $250'
+                }
+            ];
+            %>
+            <% servicios.forEach(s => { %>
+            <div class="col-md-4">
+                <div class="service-card p-4 rounded-4 h-100">
+                    <div class="icon-box mb-3"><i class="bi <%= s.icono %>"></i></div>
+                    <h5 class="fw-bold mb-2"><%= s.titulo %></h5>
+                    <p class="text-muted mb-3"><%= s.desc %></p>
+                    <span class="badge bg-primary-soft"><%= s.precio %></span>
+                </div>
+            </div>
+            <% }); %>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESO -->
+<section class="py-6 bg-dark-secondary">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="badge badge-custom mb-2">Cómo trabajamos</span>
+            <h2 class="fw-bold">Nuestro proceso</h2>
+        </div>
+        <div class="row g-4">
+            <% const pasos = [
+                { num: '01', titulo: 'Análisis', desc: 'Entendemos tus objetivos y necesidades.' },
+                { num: '02', titulo: 'Diseño', desc: 'Prototipamos la solución ideal para ti.' },
+                { num: '03', titulo: 'Desarrollo', desc: 'Construimos con metodologías ágiles.' },
+                { num: '04', titulo: 'Entrega', desc: 'Lanzamos y damos soporte continuo.' }
+            ]; %>
+            <% pasos.forEach(p => { %>
+            <div class="col-md-3">
+                <div class="proceso-card p-4 rounded-4 text-center">
+                    <span class="proceso-num"><%= p.num %></span>
+                    <h6 class="fw-bold mt-3 mb-2"><%= p.titulo %></h6>
+                    <p class="text-muted small mb-0"><%= p.desc %></p>
+                </div>
+            </div>
+            <% }); %>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section py-6">
+    <div class="container text-center">
+        <h2 class="fw-bold text-white mb-4">¿Necesitas un servicio personalizado?</h2>
+        <a href="/contactenos" class="btn btn-primary-custom btn-lg px-5">Solicitar cotización</a>
+    </div>
+</section>
+
+<%- include('../partials/footer') %>

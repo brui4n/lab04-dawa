@@ -1,0 +1,98 @@
+<%- include('../partials/header') %>
+
+<!-- PAGE HEADER -->
+<section class="page-header py-5">
+    <div class="container text-center text-white">
+        <span class="badge badge-custom mb-3">Estamos para ayudarte</span>
+        <h1 class="display-5 fw-bold"><span class="text-gradient">Contáctenos</span></h1>
+        <p class="lead text-white-50">Cuéntanos sobre tu proyecto y te responderemos en menos de 24 horas.</p>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="py-6">
+    <div class="container">
+        <div class="row g-5">
+            <!-- Formulario -->
+            <div class="col-lg-7">
+                <div class="feature-card p-5 rounded-4">
+                    <h3 class="fw-bold mb-4">Envíanos un mensaje</h3>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label text-muted small">Nombre</label>
+                                <input type="text" class="form-control form-control-dark" placeholder="Tu nombre">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-muted small">Apellido</label>
+                                <input type="text" class="form-control form-control-dark" placeholder="Tu apellido">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-muted small">Correo electrónico</label>
+                                <input type="email" class="form-control form-control-dark" placeholder="correo@ejemplo.com">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-muted small">Servicio de interés</label>
+                                <select class="form-select form-control-dark">
+                                    <option value="">Selecciona un servicio...</option>
+                                    <option>Desarrollo Web</option>
+                                    <option>Apps Móviles</option>
+                                    <option>Cloud & DevOps</option>
+                                    <option>Consultoría IT</option>
+                                    <option>Ciberseguridad</option>
+                                    <option>Diseño UX/UI</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-muted small">Mensaje</label>
+                                <textarea class="form-control form-control-dark" rows="5" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary-custom w-100 py-3">
+                                    <i class="bi bi-send me-2"></i>Enviar mensaje
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Info de contacto -->
+            <div class="col-lg-5">
+                <h3 class="fw-bold mb-4">Información de contacto</h3>
+                <div class="d-flex flex-column gap-4">
+                    <div class="contact-info-card p-4 rounded-4 d-flex align-items-center gap-3">
+                        <div class="icon-box-sm"><i class="bi bi-geo-alt"></i></div>
+                        <div>
+                            <p class="fw-semibold mb-0">Dirección</p>
+                            <p class="text-muted small mb-0">Ciudad de Guatemala, Guatemala</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card p-4 rounded-4 d-flex align-items-center gap-3">
+                        <div class="icon-box-sm"><i class="bi bi-telephone"></i></div>
+                        <div>
+                            <p class="fw-semibold mb-0">Teléfono</p>
+                            <p class="text-muted small mb-0">+502 1234-5678</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card p-4 rounded-4 d-flex align-items-center gap-3">
+                        <div class="icon-box-sm"><i class="bi bi-envelope"></i></div>
+                        <div>
+                            <p class="fw-semibold mb-0">Correo</p>
+                            <p class="text-muted small mb-0">info@miempresa.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card p-4 rounded-4 d-flex align-items-center gap-3">
+                        <div class="icon-box-sm"><i class="bi bi-clock"></i></div>
+                        <div>
+                            <p class="fw-semibold mb-0">Horario</p>
+                            <p class="text-muted small mb-0">Lun–Vie: 8:00am – 6:00pm</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<%- include('../partials/footer') %>
